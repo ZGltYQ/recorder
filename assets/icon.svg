@@ -1,0 +1,27 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="#4A90E2"/>
+
+  <!-- Microphone body -->
+  <rect x="216" y="140" width="80" height="120" rx="40" fill="#FFFFFF"/>
+
+  <!-- Microphone stand -->
+  <path d="M 256 260 L 256 340" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 220 340 L 292 340" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Sound waves -->
+  <path d="M 340 200 Q 360 230 340 260" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 360 180 Q 390 230 360 280" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <path d="M 172 200 Q 152 230 172 260" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 152 180 Q 122 230 152 280" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- Microphone grille lines -->
+  <line x1="230" y1="160" x2="230" y2="240" stroke="#4A90E2" stroke-width="3"/>
+  <line x1="245" y1="160" x2="245" y2="240" stroke="#4A90E2" stroke-width="3"/>
+  <line x1="260" y1="160" x2="260" y2="240" stroke="#4A90E2" stroke-width="3"/>
+  <line x1="275" y1="160" x2="275" y2="240" stroke="#4A90E2" stroke-width="3"/>
+
+  <!-- Microphone bracket -->
+  <path d="M 190 230 Q 190 280 256 280 Q 322 280 322 230" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+</svg>

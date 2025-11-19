@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+python-backend/venv/
+
+# Build outputs
+dist/
+build/
+src/renderer/build/
+
+# Models (large files)
+models/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Package outputs
+*.AppImage
+*.rpm
+*.deb

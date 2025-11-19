@@ -1,0 +1,35 @@
+/* Custom scrollbar styling to match app theme */
+.transcription-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(217.2 32.6% 25%) hsl(217.2 32.6% 12%);
+}
+
+/* Webkit browsers (Chrome, Safari, Edge) */
+.transcription-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+
+.transcription-scrollbar::-webkit-scrollbar-track {
+  background: hsl(217.2 32.6% 12%);
+  border-radius: 10px;
+}
+
+.transcription-scrollbar::-webkit-scrollbar-thumb {
+  background: hsl(217.2 32.6% 25%);
+  border-radius: 10px;
+  border: 2px solid hsl(217.2 32.6% 12%);
+}
+
+.transcription-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: hsl(217.2 91.2% 59.8%);
+}
+
+/* Custom animations */
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
